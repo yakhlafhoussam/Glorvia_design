@@ -1,0 +1,13 @@
+/* =========================================================
+   Glorvia Media — Brand Design Tokens
+   ========================================================= */
+:root {
+  /* Primary brand red — used for CTAs, accents, active states */
+  --glorvia-red: #ba1e1f;
+
+  /* Deep dark red — used for team portal accents and darker elements */
+  --glorvia-red-dark: #8a0b0b;
+
+  /* Soft blush pink — used for icon backgrounds, table headers, subtle tints */
+  --glorvia-blush: #e4c4bd;
+}
